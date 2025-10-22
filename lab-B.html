@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista zadań</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px auto;
+            max-width: 600px;
+        }
+        h1 {
+            text-align: center;
+        }
+        #search {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            background: #f5f5f5;
+            margin-bottom: 8px;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 6px;
+        }
+        li span.task {
+            flex-grow: 1;
+            margin-right: 10px;
+        }
+        li button {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 5px 8px;
+            cursor: pointer;
+        }
+        li button:hover {
+            background: #c0392b;
+        }
+        #new-task {
+            width: 60%;
+            padding: 8px;
+        }
+        #new-date {
+            width: 30%;
+            padding: 8px;
+        }
+        #add-btn {
+            padding: 8px 12px;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>📝 Lista zadań</h1>
+
+<input type="text" id="search" placeholder="Szukaj zadania...">
+
+<ul id="task-list">
+    <li>
+        <span class="task">Nauczyć się Gita</span>
+        <small>Termin: 2025-10-25</small>
+        <button class="delete-btn">🗑️</button>
+    </li>
+    <li>
+        <span class="task">Zrobić laboratorium JS</span>
+        <small>Termin: 2025-10-27</small>
+        <button class="delete-btn">🗑️</button>
+    </li>
+</ul>
+
+<div id="add-task">
+    <input type="text" id="new-task" placeholder="Nowe zadanie...">
+    <input type="datetime-local" id="new-date">
+    <button id="add-btn">Dodaj</button>
+</div>
+
+<script src="lab-B.js"></script>
+
+</body>
+</html>
